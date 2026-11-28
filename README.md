@@ -9,36 +9,36 @@ Welcome to my central Python repository ! This workspace serves as a structured 
 The project directories are organized systematically by domain:
 
 ### Core Python & Programming Foundations
-*   Basic_python – Introduction to syntax, variables, data types, and structural basics.
-*   control_statement – Implementation of conditional branches (`if/else`) and logic flow.
+*   Basic python – Introduction to syntax, variables, data types, and structural basics.
+*   control statement – Implementation of conditional branches (`if/else`) and logic flow.
 *   loops – Iteration mechanics including `for` loops, `while` loops, and comprehension patterns.
-*   function_&_models – Functional programming principles, modular code blocks, and model logic.
-*   list_in_python – Deep dive into list manipulation, indexing, slicing, and list methods.
-*   string_in_python – String parsing, formatting techniques, and text-manipulation utilities.
-*   Tuples_set_&_dictionaries – Working with advanced built-in data structures and optimization.
-*   Object_orient_pro – Object-Oriented Programming (OOP) architectures using classes, inheritance, and polymorphism.
-*   File&Exception_handling – Safe file read/write mechanics and robust runtime error trapping.
+*   function & models – Functional programming principles, modular code blocks, and model logic.
+*   list in python – Deep dive into list manipulation, indexing, slicing, and list methods.
+*   string in python – String parsing, formatting techniques, and text manipulation utilities.
+*   Tuples set & dictionaries – Working with advanced built in data structures and optimization.
+*   Object orient pro – Object Oriented Programming (OOP) architectures using classes, inheritance, and polymorphism.
+*   File & Exception handling – Safe file read/write mechanics and robust runtime error trapping.
 *   RegEx – Pattern matching and text extraction using Regular Expressions.
 
 ### Web Development & API Engineering
-*   Django – Large-scale web architectures, MVC pattern implementation, and server-side logic.
-*   Rest_api_using_Django – Building scalable RESTful backend services using Django REST Framework (DRF).
-*   Flask – Lightweight micro-framework implementations and routing workflows.
+*   Django – Large scale web architectures, MVC pattern implementation, and server side logic.
+*   Rest api using Django – Building scalable RESTful backend services using Django REST Framework (DRF).
+*   Flask – Lightweight micro framework implementations and routing workflows.
 
 ### Automation & Web Scraping
-*   Automation_selenium – Browser automation scripts, UI testing workflows, and interaction pipelines.
-*   Auto_posting – Specialized scripts designed for scheduled content distribution and automated posting tasks.
+*   Automation selenium – Browser automation scripts, UI testing workflows, and interaction pipelines.
+*   Auto posting – Specialized scripts designed for scheduled content distribution and automated posting tasks.
 *   Webscraping – Modern data parsing using libraries like BeautifulSoup and Scrapy to extract web data.
 
 ### Data Science & Computer Vision
-*   Python_Data_analysis – Data wrangling, exploratory data analysis (EDA), and processing pipelines.
-*   OpenCV – Computer vision implementations, image filtering, and real-time video processing.
+*   Python Data analysis – Data wrangling, exploratory data analysis (EDA), and processing pipelines.
+*   OpenCV – Computer vision implementations, image filtering, and real time video processing.
 
 ### Database Management
-*   Database_postgreSQL_and_pyt.. – Relational database integration using PostgreSQL and Python ORMs/drivers.
+*   Database postgreSQL and pyt.. – Relational database integration using PostgreSQL and Python ORMs/drivers.
 
 ### Projects & Practical Work
-*   xpython_project/Project_1 – End-to-end applied Python application lifecycle.
+*   Animal Rescue project/Project 1 – End-to-end applied Python application lifecycle.
 *   Assignment – Academic and practical problem sets testing engineering depth.
 *   Practice_folder – Sandboxed environment for prototyping features and quick script testing.
 
@@ -71,8 +71,3 @@ Make sure you have Python 3.14.7 installed on your local environment.
 *   Automation & Scraping: Selenium, BeautifulSoup4
 *   Data & Vision: OpenCV, Pandas, NumPy
 *   Database: PostgreSQL
-
-
-
-
-

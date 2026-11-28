@@ -23,4 +23,5 @@ print("True or False and False is True :", True or False and False) # Output is 
 
 #============================ Warning ================================
 
+
 # In PEMDAS we always calculate left to right only =    the left-to-right rule only applies to multiplication, division, addition, and subtraction.

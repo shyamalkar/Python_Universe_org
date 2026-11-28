@@ -42,8 +42,8 @@ print(5 <= 4)   # False
 #Boolean Operator
 
 print("True and True =", True and True)    # True, 
-print("True and False=", True and False)   # False
-print("False and False=", False and True)   # False
+print("True and False =", True and False)   # False
+print("False and False =", False and True)   # False
 print("False and False =",False and False)  # False
 
 # or function is different than and function. 
