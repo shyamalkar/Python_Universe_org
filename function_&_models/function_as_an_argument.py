@@ -8,6 +8,5 @@ print(add(2, 3))
 def calculate(func, x, y):
     return func(x, y)
 
-print(calculate(add, 5, 3)) # here add function send as argument. 
-
+print(calculate(add, 5, 3))
 

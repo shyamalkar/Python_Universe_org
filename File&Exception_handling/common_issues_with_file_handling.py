@@ -1,4 +1,4 @@
-"""#File not found error . 
+"""Error :- #File not found error . 
 with open("data.txt", "r") as f:
     print(f.read()) #Show error because this file does't excist
 """
